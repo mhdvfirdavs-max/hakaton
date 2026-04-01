@@ -234,14 +234,25 @@ section {
         }
     }
 }
+
 .div_6 {
-    width: 370px;
+    display: flex;
+    margin-left: 100px;
+    gap: 20px;
+    padding: 5px 10px;
+    width: 380px;
     height: 30px;
     border-radius: 10px;
     background-color: #F6F6F7;
+
     div:nth-child(1) {
         width: 46px;
         height: 30px;
+        background-color: #C2E66E;
         border-radius: 8px;
+        margin-top: -6px;
+        padding: 5px;
+        margin-left: -10px;
+        cursor: pointer;
     }
 }
